@@ -1,0 +1,1 @@
+If your business operates in a regulated environment (e.g. the Finance sector) the number and types of databases/documents used will dictate the collection of some key data from an individual.
